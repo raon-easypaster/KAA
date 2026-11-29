@@ -456,8 +456,8 @@ export default function HomePage() {
                     {/* 교회 사역 프로그램 바로가기 */}
                     <a href="/programs" className="programs-strip">
                         <span>
-                            <strong>🛠️ 교회 사역 프로그램 내려받기</strong>
-                            <small>예배송출 · 라온 스트림덱 · 라온 플래너 · 라온 뮤직시트 · 나만의 라이브위키 · AI 콘솔메이트 · 라온 교회 올인원</small>
+                            <strong>🛠️ 교회 사역 프로그램 · 🎮 직접 만든 게임</strong>
+                            <small>예배송출 · 라온 스트림덱 · 라온 플래너 · 라온 뮤직시트 · 나만의 라이브위키 · AI 콘솔메이트 · 라온 교회 올인원 · 게임: 바울 G.T.A. · 라온트리 바리스타</small>
                         </span>
                         <span>프로그램 보기 →</span>
                     </a>

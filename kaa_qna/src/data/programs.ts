@@ -159,3 +159,48 @@ export const PROGRAMS: Program[] = [
         note: '지금 열심히 만들고 있습니다. 공개되면 이 자리에서 바로 내려받으실 수 있게 안내하겠습니다.',
     },
 ];
+
+// 직접 만든 게임 (/programs 아래쪽 "직접 만든 게임")
+export const GAMES: Program[] = [
+    {
+        id: 'paul-gta',
+        name: '바울 G.T.A. — 복음 배달 대작전',
+        tagline: '나귀 뚜벅이와 함께 사울이 바울이 되어 로마까지 복음을 전하는 길을 따라가는 어린이 성경 게임',
+        status: 'free',
+        statusLabel: '무료 · 어린이 성경 게임',
+        maker: '쉬운목사 이광복',
+        platforms: '휴대폰 · 태블릿 · PC (설치 없이 웹에서)',
+        features: [
+            '사울의 회심부터 1·2·3차 전도여행, 로마까지 — 프롤로그 · 1~10장 · 에필로그(밧모섬의 요한)',
+            '길에서는 운전하며 복음을 배달하고, 마을에서는 가게를 운영하며 섬기기',
+            '광주리 내리기 · 폭풍 속 배 조종 같은 장면별 미니게임',
+            '난이도 4단계(미취학 · 쉬움 · 보통 · 도전)와 글 읽어 주기',
+            '성경 인용은 개역한글, 성경에 없는 장면은 🎭 상상 장면으로 표시',
+        ],
+        poster: '/images/programs/paul-gta.webp',
+        links: [
+            { label: '🎮 바로 플레이하기', url: 'https://paul-gta.vercel.app', primary: true },
+        ],
+        note: 'G.T.A.는 Gospel Travel Adventure(복음 여행 모험)의 약자입니다. 회원가입·광고·외부 전송 없이 브라우저에서 바로 즐기고, 진행은 그 기기에 자동 저장됩니다. 주일학교 수업에 한 장씩 활용하기 좋습니다.',
+    },
+    {
+        id: 'raontree-barista',
+        name: '라온트리 바리스타',
+        tagline: '부천 소사 로스터리 & 핸드드립 카페 "라온트리"에서 바리스타가 되어 보는 3D 카페 게임',
+        status: 'free',
+        statusLabel: '무료 · 3D 카페 게임',
+        maker: '쉬운목사 이광복',
+        platforms: '휴대폰 · 태블릿 · PC (설치 없이 웹에서)',
+        features: [
+            '실제 매장을 3D로 옮기고, 메뉴판 가격도 매장 그대로',
+            '에스프레소 샷 · 핸드드립 · 로스팅을 직접',
+            '드립 손님의 취향(산미 · 고소)에 맞춰 원두 고르기',
+            '30일 영업을 끝까지 마치면 실제 라온트리 매장에서 쓰는 쿠폰',
+        ],
+        poster: '/images/programs/raontree-barista.webp',
+        links: [
+            { label: '🎮 바로 플레이하기', url: 'https://raontree-barista.vercel.app', primary: true },
+        ],
+        note: '설치 없이 브라우저에서 바로 즐기고, 진행 기록은 그 기기에 저장됩니다.',
+    },
+];

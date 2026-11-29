@@ -287,7 +287,11 @@ try {
         const posters = [...pg.text.matchAll(/src="(\/images\/programs\/[^"]+)"/g)].map(m => m[1]);
         const badPosters = [];
         for (const src of posters) { const r = await fetch(base + src); if (r.status !== 200) badPosters.push(`${src} (${r.status})`); }
-        check('프로그램: 소개 이미지가 모두 열린다', posters.length >= 4 && badPosters.length === 0,
+        check('게임: 바울 G.T.A.·라온트리 바리스타 소개와 플레이 링크가 있다',
+            pg.text.includes('직접 만든 게임') && pg.text.includes('바울 G.T.A.') && pg.text.includes('라온트리 바리스타')
+            && pg.text.includes('href="https://paul-gta.vercel.app"') && pg.text.includes('href="https://raontree-barista.vercel.app"'));
+        check('홈: 프로그램 띠에 직접 만든 게임이 보인다', home.text.includes('바울 G.T.A.') && home.text.includes('라온트리 바리스타'));
+        check('프로그램: 소개 이미지가 모두 열린다', posters.length >= 6 && badPosters.length === 0,
             `이미지 ${posters.length}개, 실패: ${badPosters.join(', ')}`);
     }
 } finally {
